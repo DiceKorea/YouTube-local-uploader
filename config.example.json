@@ -1,0 +1,20 @@
+{
+  "_comment": "uploader.py 기본 설정. 필요한 값만 바꾸고 config.json 으로 저장하면 됩니다. (없으면 기본값 사용)",
+
+  "drive_root": "G:\\내 드라이브\\youtube-upload-queue",
+  "profile_dir": "profile",
+  "browser_channel": "chrome",
+
+  "poll_seconds": 10,
+  "stable_interval_seconds": 2.0,
+  "stable_checks": 3,
+
+  "file_wait_timeout_seconds": 1800,
+  "upload_timeout_seconds": 3600,
+  "hd_check_timeout_seconds": 180,
+
+  "headless": false,
+  "archive_failed_jobs": true,
+  "log_file": "uploader.log",
+  "default_language": "ko"
+}

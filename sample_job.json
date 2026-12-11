@@ -1,0 +1,21 @@
+{
+  "job_id": "20261211-sample-01-1080p",
+  "video_file": "sample_video_1080p.mp4",
+
+  "title": "눈 내리는 밤, 고즈넉한 노천 온천 물소리 20초 ♨️ #shorts #물소리 #ASMR #힐링",
+  "description": "말 없이 듣기 좋은 20초, 눈 내리는 밤의 노천 온천.\n\n#shorts #물소리 #ASMR #힐링 #쇼츠 #빗소리",
+  "tags": ["힐링", "ASMR", "물소리", "온천", "눈오는밤", "shorts", "쇼츠", "백색소음"],
+
+  "playlist": "힐링",
+  "made_for_kids": false,
+  "synthetic_media": true,
+  "paid_promotion": false,
+
+  "thumbnail_file": null,
+  "category": null,
+  "language": "ko",
+  "visibility": "private",
+
+  "created_at": "2026-12-11T11:00:00+09:00",
+  "note": "원본 1080p. 업로드 후 results/에서 sd_hd_status 확인 → 승인 시 공개 전환."
+}

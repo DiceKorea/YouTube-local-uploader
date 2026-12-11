@@ -1,0 +1,22 @@
+# 로그인 세션 (Google 계정 쿠키) — 절대 커밋 금지
+profile/
+
+# 가상환경
+.venv/
+venv/
+
+# 로그·결과물
+*.log
+
+# 개인 설정
+config.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
